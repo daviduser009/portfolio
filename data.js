@@ -51,5 +51,11 @@ export const profissionals = [
     "Desenvolvi um gerador de relatórios integrado com banco de dados no Lazarus utilizando a linguagem Pascal.",
     "images/report.PNG",
     ["Pascal", "MySQL", "LazReport"]
+  ),
+  new Profissional(
+    "Automação e Scraping",
+    "Desenvolvi uma automação que realiza scraping de um site e executa ações a partir de sinais enviados do Telegram.",
+    "images/bacbo.PNG",
+    ["Python"]
   )
 ];
